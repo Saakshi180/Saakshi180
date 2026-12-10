@@ -16,13 +16,30 @@ I believe in learning deeply, building practical projects, and contributing to o
 - Open Source Contributions
 - GSoC 2027 Preparation
 
-## 🛠️ Technologies I'm Exploring
+## 🛠️ Technology Stack
 
-- **Languages:** JavaScript, Python
-- **Web:** HTML, CSS, React, Node.js
-- **Tools:** Git, GitHub, VS Code
-- **Interests:** AI, Web Development, Open Source
+### Programming Languages
+- JavaScript
+- Python
 
+### Frontend Development
+- HTML5
+- CSS3
+- React
+
+### Backend Development
+- Node.js
+
+### Developer Tools
+- Git
+- GitHub
+- VS Code
+
+### Areas of Interest
+- Artificial Intelligence
+- Machine Learning
+- Open Source Development
+- Web3
 ## 🎯 My Goals
 
 - Build meaningful real-world projects.
