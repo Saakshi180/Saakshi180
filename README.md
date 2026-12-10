@@ -48,6 +48,24 @@ I believe in learning deeply, building practical projects, and contributing to o
 - Participate in GSoC 2027.
 - Grow as an independent Software Engineer.
 
+  ## 💻 Featured Projects
+
+Projects I'm building to strengthen my engineering skills.
+
+| Project | Description | Status |
+|---|---|---|
+| 100xDevs Journey | Programming learning notes and exercises | In Progress |
+| Computer Science Fundamentals | Core CS concepts and practical implementations | In Progress |
+| AI Projects | Exploring practical AI applications | Planned |
+
+More projects coming soon!
+
+## 🌍 Open Source Journey
+
+I'm exploring open-source communities, learning how real-world codebases work, and preparing to make meaningful contributions.
+
+My goal is to collaborate, learn from experienced developers, and contribute quality code.
+
 ## 📌 My Learning Philosophy
 
 Learn deeply. Build consistently. Understand the fundamentals. Improve through practice.
