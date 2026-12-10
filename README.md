@@ -77,3 +77,13 @@ Learning, experimenting, building and documenting my engineering journey.
 ---
 
 **Create • Learn • Build • Experiment**
+
+## 🤝 Connect With Me
+
+I'm always interested in learning, collaborating and connecting with fellow developers.
+
+- **GitHub:** [Saakshi180](https://github.com/Saakshi180)
+- **LinkedIn:** [Sakshi Wanjari](https://www.linkedin.com/in/sakshi-wanjari)
+- **X (Twitter):** [@sakshi_9999](https://x.com/sakshi_9999)
+
+Let's learn, build and grow together! 🚀
